@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+    <div class="container">
+        <h2>Admin Dashboard: Issue Tracking</h2>
+
+        <div class="nav-links">
+            <a href="/">&larr; Submit New Issue</a>
+            <a href="/logout" style="color: #DC2626;">Logout</a>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Category</th>
+                    <th>Status</th>
+                    <th>Submitted (UTC)</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                {% for c in complaints %}
+                <tr>
+                    <td>#{{ c.id }}</td>
+                    <td style="font-weight: 500;">{{ c.title }}</td>
+                    <td>{{ c.category }}</td>
+                    <td>
+                        {% if c.status == 'Open' %}
+                        <span class="badge badge-open">Open</span>
+                        {% else %}
+                        <span class="badge badge-resolved">Resolved</span>
+                        {% endif %}
+                    </td>
+                    <td style="color: #6B7280; font-size: 14px;">{{ c.timestamp.strftime('%b %d, %H:%M') }}</td>
+                    <td>
+                        {% if c.status == 'Open' %}
+                        <form action="{{ url_for('resolve', id=c.id) }}" method="POST" style="margin: 0;">
+                            <button type="submit" style="padding: 6px 12px; font-size: 13px;">Resolve</button>
+                        </form>
+                        {% else %}
+                        <span style="color: #9CA3AF; font-size: 14px; font-weight: 500;">✔ Done</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+
+            </tbody>
+        </table>
+    </div>
+    <script src="{{ url_for('static', filename='theme.js') }}"></script>
+</body>
+
+</html>

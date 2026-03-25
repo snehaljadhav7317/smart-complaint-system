@@ -1,0 +1,280 @@
+/* Abstract Image Background */
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* <--- ADD THIS LINE */
+    min-height: 100vh;
+    color: #022C22;
+
+    background-color: #064E3B;
+    background-image: url('https://images.presentationgo.com/2025/07/green-abstract-gradient-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+/* Pastel Green Frosted Glass Container */
+.container {
+    background: rgba(209, 250, 229, 0.65);
+    /* Translucent pastel mint */
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    /* Soft white border */
+
+    padding: 30px 40px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 900px;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+    animation: slideUpFade 0.8s ease-out forwards;
+}
+
+/* Container lifts up on hover */
+.container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3), 0 0 20px rgba(16, 185, 129, 0.2);
+}
+
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 {
+    margin-top: 0;
+    color: #064E3B;
+    /* Deep emerald */
+    border-bottom: 2px solid rgba(6, 78, 59, 0.1);
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+/* Inputs blending with the pastel theme */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #065F46;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #022C22;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    /* Mint border */
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #059669;
+    /* Strong emerald on focus */
+    background: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.15);
+    transform: scale(1.01);
+}
+
+/* Vibrant Emerald Button */
+button {
+    background: linear-gradient(135deg, #10B981, #059669);
+    /* Bright green to dark green */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.5);
+}
+
+/* Emerald Table Styling */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 15px 12px;
+    text-align: left;
+}
+
+th {
+    color: #065F46;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(6, 78, 59, 0.1);
+}
+
+tbody tr {
+    background: rgba(255, 255, 255, 0.4);
+    /* Frosted white/mint rows */
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.8);
+    transform: scale(1.015) translateX(5px);
+    box-shadow: -5px 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+tbody td:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+tbody td:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* Status Badges */
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge-open {
+    background-color: #FEF3C7;
+    color: #B45309;
+    border: 1px solid #FDE68A;
+}
+
+.badge-resolved {
+    background-color: #34D399;
+    color: #022C22;
+    border: 1px solid #10B981;
+}
+
+/* Links */
+a {
+    color: #059669;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #047857;
+    text-decoration: underline;
+}
+
+.nav-links {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* The floating toggle button in the top right */
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    color: inherit;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    backdrop-filter: blur(5px);
+    font-weight: 600;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.theme-toggle:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: scale(1.05);
+}
+
+/* --- DARK THEME OVERRIDES --- */
+body.dark-theme {
+    color: #F8FAFC;
+}
+
+body.dark-theme .theme-toggle {
+    color: #F8FAFC;
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Dark Frosted Glass Container */
+body.dark-theme .container {
+    background: rgba(15, 23, 42, 0.75);
+    /* Dark slate glass */
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Dark Text & Inputs */
+body.dark-theme h2 {
+    color: #F8FAFC;
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme label {
+    color: #CBD5E1;
+}
+
+body.dark-theme input,
+body.dark-theme textarea {
+    background: rgba(30, 41, 59, 0.8);
+    color: #FFFFFF;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme input:focus,
+body.dark-theme textarea:focus {
+    background: rgba(15, 23, 42, 0.9);
+}
+
+/* Dark Table Rows */
+body.dark-theme th {
+    color: #94A3B8;
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme tbody tr {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+body.dark-theme tbody tr:hover {
+    background: rgba(0, 0, 0, 0.4);
+}

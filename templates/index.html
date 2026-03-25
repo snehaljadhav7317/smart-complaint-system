@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Submit an Issue</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+    <div class="container" style="max-width: 500px;">
+        <h2>Submit an Issue</h2>
+        <form action="/submit" method="POST">
+            <div class="form-group">
+                <label for="title">Issue Title</label>
+                <input type="text" id="title" name="title" required placeholder="e.g., Wi-Fi is down in Library">
+            </div>
+            <div class="form-group">
+                <label for="description">Details</label>
+                <textarea id="description" name="description" rows="5" required
+                    placeholder="Describe the issue..."></textarea>
+            </div>
+            <button type="submit" style="width: 100%;">Submit Ticket</button>
+        </form>
+        <div style="margin-top: 20px; text-align: center;">
+            <a href="/dashboard">Admin Login &rarr;</a>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='theme.js') }}"></script>
+</body>
+
+</html>
