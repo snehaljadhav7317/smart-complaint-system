@@ -21,16 +21,21 @@ A full-stack, Model-View-Controller (MVC) web application designed to streamline
    ```bash
    git clone [https://github.com/snehaljadhav7317/smart-complaint-system.git](https://github.com/snehaljadhav7317/smart-complaint-system.git)
    cd smart-complaint-system
+    ```
 
 2. **Create a virtual environment:**
+   ```bash
    python -m venv venv
     source venv/bin/activate  # On Windows use: venv\Scripts\activate
-
+    ```
 3. **Install dependencies:**
+   ```bash
    pip install Flask Flask-SQLAlchemy
-
+   ```
 4.**Run the app:**
+   ```bash
    python app.py
+   ```
 
 ## 🔐 Admin Access
 To access the dashboard, navigate to `/login`.
