@@ -41,4 +41,12 @@ A full-stack, Model-View-Controller (MVC) web application designed to streamline
 To access the dashboard, navigate to `/login`.
 * **Username:** `admin`
 * **Password:** `password123`
+<img width="1366" height="768" alt="Screenshot (471)" src="https://github.com/user-attachments/assets/bb38ac7b-03c0-45a4-8e99-1bc98ffd887b" />
+<img width="1366" height="768" alt="Screenshot (472)" src="https://github.com/user-attachments/assets/3b277c49-5c38-41ac-883f-df00419fbbf8" />
+<img width="1366" height="768" alt="Screenshot (473)" src="https://github.com/user-attachments/assets/c0292ae4-c1be-45ae-9f55-24dfd2c23942" />
+<img width="1366" height="768" alt="Screenshot (474)" src="https://github.com/user-attachments/assets/de8ab3e1-a619-4e95-a403-fb584865da2a" />
+
+<img width="1366" height="768" alt="Screenshot (475)" src="https://github.com/user-attachments/assets/bf2be900-a543-4054-8928-b809be1f3409" />
+
+
 
